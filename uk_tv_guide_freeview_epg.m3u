@@ -1,0 +1,73 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/dp247/Freeview-EPG/master/epg.xml"
+#EXTINF:-1 tvg-chno="1" tvg-id="BBCOne.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-hd-uk.png" group-title="UK General",BBC One
+http://94.130.33.171:8089/1/index.m3u8
+#EXTINF:-1 tvg-chno="2" tvg-id="BBCTwo.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-two-hd-uk.png" group-title="UK General",BBC Two HD
+http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8
+#EXTINF:-1 tvg-chno="3" tvg-id="ITV1.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png" group-title="UK General",ITV1
+http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
+#EXTINF:-1 tvg-chno="4" tvg-id="Channel4.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-4-uk.png" group-title="UK General",Channel 4
+http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8
+#EXTINF:-1 tvg-chno="5" tvg-id="Channel5.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Channel_5_%282020%29.svg/960px-Channel_5_%282020%29.svg.png" group-title="UK General",Channel 5
+http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
+#EXTINF:-1 tvg-chno="6" tvg-id="ITV2.uk" tvg-logo="https://i.imgur.com/2BpUK0W.png" group-title="UK General",ITV2
+http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
+#EXTINF:-1 tvg-chno="7" tvg-id="BBCThree.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/BBC_Three_2022.svg/960px-BBC_Three_2022.svg.png" group-title="UK General",BBC Three
+http://85.237.89.70:9590/uk-s/BBC-Three-HD/index.m3u8
+#EXTINF:-1 tvg-chno="8" tvg-id="BBCFour.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/960px-BBC_Four_logo_2021.svg.png" group-title="UK General",BBC Four
+http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
+#EXTINF:-1 tvg-chno="9" tvg-id="BBCOne.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/BBC_One_logo_2021.svg/960px-BBC_One_logo_2021.svg.png" group-title="UK General",BBC One West Midlands [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_west_midlands/pc_hd_abr_v2.mpd
+#EXTINF:-1 tvg-chno="10" tvg-id="BBCScotland.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/BBC_Scotland_2021_%28channel%29.svg/960px-BBC_Scotland_2021_%28channel%29.svg.png" group-title="UK General",BBC Scotland [Geo-blocked]
+https://vs-cmaf-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_scotland_hd/iptv_hd_abr_v1.mpd
+#EXTINF:-1 tvg-chno="11" tvg-id="ITV3.uk" tvg-logo="https://i.imgur.com/JuyM2z5.png" group-title="UK Entertainment",ITV3
+http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
+#EXTINF:-1 tvg-chno="12" tvg-id="ITV4.uk" tvg-logo="https://i.imgur.com/DYI4IA2.png" group-title="UK Entertainment",ITV4
+http://94.130.33.171:8089/25/index.m3u8
+#EXTINF:-1 tvg-chno="13" tvg-id="E4.uk" tvg-logo="https://i.imgur.com/22MfjF4.png" group-title="UK Entertainment",E4
+http://85.237.89.70:9590/uk-s/E4/index.m3u8
+#EXTINF:-1 tvg-chno="14" tvg-id="4seven.uk" tvg-logo="https://i.imgur.com/Fpaxyop.png" group-title="UK Entertainment",4seven
+http://94.130.33.171:8089/29/index.m3u8
+#EXTINF:-1 tvg-chno="15" tvg-id="More4.uk" tvg-logo="https://i.imgur.com/cx5YcAU.png" group-title="UK Entertainment",More4
+http://94.130.33.171:8089/28/index.m3u8
+#EXTINF:-1 tvg-chno="16" tvg-id="UDrama.uk@SD" tvg-logo="https://i.imgur.com/cGBJx59.png" group-title="UK Entertainment",U&Drama
+http://94.130.33.171:8089/61/index.m3u8
+#EXTINF:-1 tvg-chno="17" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="UK Entertainment",Comedy Central
+http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
+#EXTINF:-1 tvg-chno="18" tvg-id="" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2202.png" group-title="UK Entertainment",Challenge
+http://94.130.33.171:8089/56/index.m3u8
+#EXTINF:-1 tvg-chno="19" tvg-id="" tvg-logo="https://i.imgur.com/PI11s9s.png" group-title="UK Entertainment",5STAR
+http://94.130.33.171:8089/31/index.m3u8
+#EXTINF:-1 tvg-chno="20" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d4/5Action_logo.svg/960px-5Action_logo.svg.png" group-title="UK Entertainment",5Action
+http://94.130.33.171:8089/54/index.m3u8
+#EXTINF:-1 tvg-chno="21" tvg-id="UDave.uk" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2306.png" group-title="UK Entertainment",U&Dave
+http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8
+#EXTINF:-1 tvg-chno="22" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Documentary",Animal Planet
+http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
+#EXTINF:-1 tvg-chno="23" tvg-id="" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb2401.png" group-title="Documentary",Discovery Channel
+http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
+#EXTINF:-1 tvg-chno="24" tvg-id="" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BBC_NEWS/images/LOGO_HD/image.png" group-title="News",BBC News UK HD
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-chno="25" tvg-id="PBSAmerica.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/PBS_America_2022.svg/960px-PBS_America_2022.svg.png" group-title="Documentary",PBS America
+http://185.19.191.2:8090/PBS/index.m3u8
+#EXTINF:-1 tvg-chno="26" tvg-id="UEden.uk" tvg-logo="https://i.imgur.com/K1GKUug.png" group-title="Documentary",U&Eden
+http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
+#EXTINF:-1 tvg-chno="27" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/960px-TLC_Logo.svg.png" group-title="Lifestyle",TLC
+http://94.130.33.171:8089/37/index.m3u8
+#EXTINF:-1 tvg-chno="28" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="Movies",AMC Europe
+http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8
+#EXTINF:-1 tvg-chno="29" tvg-id="CartoonNetwork.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Kids",Cartoon Network
+http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
+#EXTINF:-1 tvg-chno="30" tvg-id="Boomerang.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png" group-title="Kids",Boomerang
+http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
+#EXTINF:-1 tvg-chno="31" tvg-id="Nickelodeon.uk" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Kids",Nickelodeon
+http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
+#EXTINF:-1 tvg-chno="32" tvg-id="" tvg-logo="https://i.imgur.com/auecTS3.png" group-title="Kids",Moonbug Kids
+https://moonbug-rokuus.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-chno="33" tvg-id="" tvg-logo="https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png" group-title="Sports",Red Bull TV
+https://1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-932-WORBUKENFAST-WHALETVPLUS/932/whaletvplus/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-chno="34" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_%282025%29.svg/960px-FIFA%2B_%282025%29.svg.png" group-title="Sports",FIFA+
+https://95cedebd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-chno="35" tvg-id="" tvg-logo="https://i.imgur.com/xy9ZxVO.png" group-title="Sports",FIFA+ Women
+https://cffda8ff.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9GSUZBUGx1c3dvbWVuX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-chno="36" tvg-id="talkSPORT.uk" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9d/Talksport_logo.png" group-title="Radio",talkSPORT
+https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
